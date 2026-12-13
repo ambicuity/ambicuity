@@ -1,0 +1,54 @@
+name: Profile README
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/**', 'assets/icons/**']
+  schedule:
+    - cron: '17 6 * * *'   # daily refresh of stars, followers, contributions
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: profile-readme, cancel-in-progress: true }
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Generate SVGs + README
+        run: node scripts/generate-svgs.mjs
+        env: { GITHUB_TOKEN: '${{ secrets.GITHUB_TOKEN }}' }
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets README.md
+          git diff --cached --quiet || git commit -m "chore(readme): refresh generated assets"
+          git push
+
+  activity:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }   # pick up the commit the build job just pushed
+      - uses: jamesgeorge007/github-activity-readme@master
+        env: { GITHUB_TOKEN: '${{ secrets.GITHUB_TOKEN }}' }
+        with: { COMMIT_MSG: 'chore(readme): update recent activity', MAX_LINES: 5 }
+
+  snapshots:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm i --no-save playwright && npx playwright install --with-deps chromium
+      - run: node scripts/snapshot.mjs
+      - uses: actions/upload-artifact@v4
+        with: { name: svg-snapshots, path: snapshots }

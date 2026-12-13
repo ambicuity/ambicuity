@@ -46,3 +46,5 @@ README_OLD.md
 # Package manager files
 package-lock.json
 yarn.lock
+# Local visual snapshots (CI uploads them as an artifact)
+snapshots/
