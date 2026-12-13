@@ -79,6 +79,7 @@
 2. 🚀 Published release [tailr 0.2.3](https://github.com/tailr-company/tailr-cli-releases/releases/tag/v0.2.3) in [tailr-company/tailr-cli-releases](https://github.com/tailr-company/tailr-cli-releases)
 3. 🚀 Published release [tailr 0.2.2](https://github.com/tailr-company/tailr-cli-releases/releases/tag/v0.2.2) in [tailr-company/tailr-cli-releases](https://github.com/tailr-company/tailr-cli-releases)
 4. 🚀 Published release [tailr 0.2.1](https://github.com/tailr-company/tailr-cli-releases/releases/tag/v0.2.1) in [tailr-company/tailr-cli-releases](https://github.com/tailr-company/tailr-cli-releases)
+5. 🚀 Published release [tailr 0.2.0](https://github.com/tailr-company/tailr-cli-releases/releases/tag/v0.2.0) in [tailr-company/tailr-cli-releases](https://github.com/tailr-company/tailr-cli-releases)
 <!--END_SECTION:activity-->
 
 </details>

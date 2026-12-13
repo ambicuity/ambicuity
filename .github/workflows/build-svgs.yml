@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths: ['scripts/**', 'assets/icons/**']
   schedule:
-    - cron: '17 6 * * *'   # daily refresh of stars, followers, contributions
+    - cron: '17 6 * * *'   # daily refresh of stars, followers, contributions, activity
   workflow_dispatch:
 permissions:
   contents: write
@@ -27,18 +27,6 @@ jobs:
           git add assets README.md
           git diff --cached --quiet || git commit -m "chore(readme): refresh generated assets"
           git push
-
-  activity:
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@v5
-        with: { ref: main }   # pick up the commit the build job just pushed
-      - uses: jamesgeorge007/github-activity-readme@master
-        env: { GITHUB_TOKEN: '${{ secrets.GITHUB_TOKEN }}' }
-        with: { COMMIT_MSG: 'chore(readme): update recent activity', MAX_LINES: 5 }
 
   snapshots:
     needs: build
