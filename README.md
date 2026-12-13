@@ -75,10 +75,10 @@
 <summary><sub>Recent public activity</sub></summary>
 
 <!--START_SECTION:activity-->
-1. ℹ️ Reopened PR [#1836](https://github.com/hiero-ledger/hiero-sdk-python/pull/1836) in [hiero-ledger/hiero-sdk-python](https://github.com/hiero-ledger/hiero-sdk-python)
-2. ❌ Closed PR [#1836](https://github.com/hiero-ledger/hiero-sdk-python/pull/1836) in [hiero-ledger/hiero-sdk-python](https://github.com/hiero-ledger/hiero-sdk-python)
-3. 💪 Opened PR [#1836](https://github.com/hiero-ledger/hiero-sdk-python/pull/1836) in [hiero-ledger/hiero-sdk-python](https://github.com/hiero-ledger/hiero-sdk-python)
-4. 💪 Opened PR [#22807](https://github.com/openclaw/openclaw/pull/22807) in [openclaw/openclaw](https://github.com/openclaw/openclaw)
+1. 🚀 Published release [Margin 0.3.0](https://github.com/ambicuity/margin/releases/tag/v0.3.0) in [ambicuity/margin](https://github.com/ambicuity/margin)
+2. 🚀 Published release [tailr 0.2.3](https://github.com/tailr-company/tailr-cli-releases/releases/tag/v0.2.3) in [tailr-company/tailr-cli-releases](https://github.com/tailr-company/tailr-cli-releases)
+3. 🚀 Published release [tailr 0.2.2](https://github.com/tailr-company/tailr-cli-releases/releases/tag/v0.2.2) in [tailr-company/tailr-cli-releases](https://github.com/tailr-company/tailr-cli-releases)
+4. 🚀 Published release [tailr 0.2.1](https://github.com/tailr-company/tailr-cli-releases/releases/tag/v0.2.1) in [tailr-company/tailr-cli-releases](https://github.com/tailr-company/tailr-cli-releases)
 <!--END_SECTION:activity-->
 
 </details>
