@@ -272,7 +272,7 @@ export const ICON_SOURCES = {
   'party-games': 'https://games.riteshrana.engineer/assets/app/icon-192.png',
   avatar: 'https://avatars.githubusercontent.com/u/44251619?s=160',
   'tobi-tools': 'https://play-lh.googleusercontent.com/osifDpZD8UBEazcNH43Io26mF__zxBIkHZYyz8j7DtC8TxIGextlZVmKYA8AkeW0OlJfsmW7A16AXFamLmCF=s256',
-  // tiler: no icon asset in the repo: drop one at assets/icons/tiler.png to override the monogram
+  // tiler: its icon is drawn at build time (Tiler/Scripts/make-icon.swift), so the 256px render is committed at assets/icons/tiler.png
 };
 const b64 = u8 => { if (typeof Buffer !== 'undefined') return Buffer.from(u8).toString('base64'); let s = ''; for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000)); return btoa(s); };
 function icnsToPng(u8) { // pick the ~256px PNG entry out of an Apple .icns container
