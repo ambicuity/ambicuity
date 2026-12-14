@@ -120,13 +120,15 @@ function whoami(d) {
 }
 
 const STACK = [['L3', 'Application', 'violet', 'what users touch', ['TypeScript', 'Node.js', 'React', 'Next.js', 'Swift', 'Kotlin']], ['L2', 'Data & state', 'amber', 'where state lives', ['PostgreSQL', 'Redis', 'Kafka', 'Ceph', 'Supabase']], ['L1', 'Core & infra', 'cyan', 'what it all runs on', ['Go', 'Python', 'Rust', 'Kubernetes', 'Docker', 'Terraform', 'AWS', 'eBPF']]];
-export const STACK_SLUGS = { TypeScript: 'typescript', 'Node.js': 'nodedotjs', React: 'react', 'Next.js': 'nextdotjs', Swift: 'swift', Kotlin: 'kotlin', PostgreSQL: 'postgresql', Redis: 'redis', Kafka: 'apachekafka', Ceph: 'ceph', Supabase: 'supabase', Go: 'go', Python: 'python', Rust: 'rust', Kubernetes: 'kubernetes', Docker: 'docker', Terraform: 'terraform', AWS: 'amazonwebservices', eBPF: 'ebpf' };
+export const STACK_SLUGS = { TypeScript: 'typescript', 'Node.js': 'nodedotjs', React: 'react', 'Next.js': 'nextdotjs', Swift: 'swift', Kotlin: 'kotlin', PostgreSQL: 'postgresql', Redis: 'redis', Kafka: 'apachekafka', Ceph: 'ceph', Supabase: 'supabase', Go: 'go', Python: 'python', Rust: 'rust', Kubernetes: 'kubernetes', Docker: 'docker', Terraform: 'terraform', AWS: 'amazonwebservices' };
+// Hand-drawn 24×24 glyphs for tools simple-icons doesn't carry (eBPF: its bee mascot).
+export const HAND_ICONS = { eBPF: 'M3.4 14.2A6.8 4.3 0 0 1 6 10.82L6 17.58A6.8 4.3 0 0 1 3.4 14.2ZM7.1 10.37A6.8 4.3 0 0 1 10 9.9L10 18.5A6.8 4.3 0 0 1 7.1 18.03ZM11.1 9.94A6.8 4.3 0 0 1 14 10.63L14 17.77A6.8 4.3 0 0 1 11.1 18.46ZM15.1 11.22A6.8 4.3 0 0 1 17 14.2L17 14.2A6.8 4.3 0 0 1 15.1 17.18ZM3.6 13.6L1.6 14.2L3.6 14.8ZM17.2 13.4a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM10.43 9.44A2.5 3.9 -28 1 0 6.77 2.56A2.5 3.9 -28 1 0 10.43 9.44ZM11.92 8.93A2.2 3.5 18 1 0 14.08 2.27A2.2 3.5 18 1 0 11.92 8.93ZM19.64 11.33L19.04 7.53L18.16 7.67L18.76 11.47ZM17.6 7.2a0.9 0.9 0 1 0 1.8 0a0.9 0.9 0 1 0 -1.8 0ZM21.02 11.77L22.42 8.37L21.58 8.03L20.18 11.43ZM21.3 7.8a0.9 0.9 0 1 0 1.8 0a0.9 0.9 0 1 0 -1.8 0Z' };
 export async function fetchStackIcons(fetchFn = fetch) {
   const out = {};
   await Promise.all(Object.entries(STACK_SLUGS).map(async ([name, slug]) => {
     try { const r = await fetchFn(`https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/${slug}.svg`); if (!r.ok) return; const m = (await r.text()).match(/<path d="([^"]+)"/); if (m) out[name] = m[1]; } catch {}
   }));
-  return out;
+  return { ...HAND_ICONS, ...out };
 }
 function stack(d) {
   const ic = d.stackIcons || {}, cyc = BEAT * 3, top = 72, bh = 80, gap = 12, bot = top + 3 * bh + 2 * gap, tx = 272, cx0 = 300, fs = 13;
