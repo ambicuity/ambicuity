@@ -75,11 +75,11 @@
 <summary><sub>Recent public activity</sub></summary>
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Margin 0.3.0](https://github.com/ambicuity/margin/releases/tag/v0.3.0) in [ambicuity/margin](https://github.com/ambicuity/margin)
-2. 🚀 Published release [tailr 0.2.3](https://github.com/tailr-company/tailr-cli-releases/releases/tag/v0.2.3) in [tailr-company/tailr-cli-releases](https://github.com/tailr-company/tailr-cli-releases)
-3. 🚀 Published release [tailr 0.2.2](https://github.com/tailr-company/tailr-cli-releases/releases/tag/v0.2.2) in [tailr-company/tailr-cli-releases](https://github.com/tailr-company/tailr-cli-releases)
-4. 🚀 Published release [tailr 0.2.1](https://github.com/tailr-company/tailr-cli-releases/releases/tag/v0.2.1) in [tailr-company/tailr-cli-releases](https://github.com/tailr-company/tailr-cli-releases)
-5. 🚀 Published release [tailr 0.2.0](https://github.com/tailr-company/tailr-cli-releases/releases/tag/v0.2.0) in [tailr-company/tailr-cli-releases](https://github.com/tailr-company/tailr-cli-releases)
+1. 🎉 Merged PR [#502](https://github.com/ambicuity/New-Grad-Jobs/pull/502) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
+2. 💪 Opened PR [#502](https://github.com/ambicuity/New-Grad-Jobs/pull/502) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
+3. 🎉 Merged PR [#501](https://github.com/ambicuity/New-Grad-Jobs/pull/501) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
+4. 💪 Opened PR [#501](https://github.com/ambicuity/New-Grad-Jobs/pull/501) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
+5. 🚀 Published release [Margin 0.3.0](https://github.com/ambicuity/margin/releases/tag/v0.3.0) in [ambicuity/margin](https://github.com/ambicuity/margin)
 <!--END_SECTION:activity-->
 
 </details>
