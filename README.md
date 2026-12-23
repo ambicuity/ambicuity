@@ -75,11 +75,11 @@
 <summary><sub>Recent public activity</sub></summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#502](https://github.com/ambicuity/New-Grad-Jobs/pull/502) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
-2. 💪 Opened PR [#502](https://github.com/ambicuity/New-Grad-Jobs/pull/502) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
-3. 🎉 Merged PR [#501](https://github.com/ambicuity/New-Grad-Jobs/pull/501) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
-4. 💪 Opened PR [#501](https://github.com/ambicuity/New-Grad-Jobs/pull/501) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
-5. 🚀 Published release [Margin 0.3.0](https://github.com/ambicuity/margin/releases/tag/v0.3.0) in [ambicuity/margin](https://github.com/ambicuity/margin)
+1. 🎉 Merged PR [#503](https://github.com/ambicuity/New-Grad-Jobs/pull/503) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
+2. 💪 Opened PR [#503](https://github.com/ambicuity/New-Grad-Jobs/pull/503) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
+3. 🎉 Merged PR [#502](https://github.com/ambicuity/New-Grad-Jobs/pull/502) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
+4. 💪 Opened PR [#502](https://github.com/ambicuity/New-Grad-Jobs/pull/502) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
+5. 🎉 Merged PR [#501](https://github.com/ambicuity/New-Grad-Jobs/pull/501) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
 <!--END_SECTION:activity-->
 
 </details>
