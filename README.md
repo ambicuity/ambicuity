@@ -75,11 +75,11 @@
 <summary><sub>Recent public activity</sub></summary>
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v1.0.4 — Rust CLI, hybrid Explore and wider job coverage](https://github.com/ambicuity/New-Grad-Jobs/releases/tag/v1.0.4) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
-2. 🎉 Merged PR [#506](https://github.com/ambicuity/New-Grad-Jobs/pull/506) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
-3. 💪 Opened PR [#506](https://github.com/ambicuity/New-Grad-Jobs/pull/506) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
-4. 🎉 Merged PR [#504](https://github.com/ambicuity/New-Grad-Jobs/pull/504) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
-5. 💪 Opened PR [#504](https://github.com/ambicuity/New-Grad-Jobs/pull/504) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
+1. 🎉 Merged PR [#14](https://github.com/ambicuity/image-download-batch/pull/14) in [ambicuity/image-download-batch](https://github.com/ambicuity/image-download-batch)
+2. 💪 Opened PR [#14](https://github.com/ambicuity/image-download-batch/pull/14) in [ambicuity/image-download-batch](https://github.com/ambicuity/image-download-batch)
+3. 🚀 Published release [v1.0.4 — Rust CLI, hybrid Explore and wider job coverage](https://github.com/ambicuity/New-Grad-Jobs/releases/tag/v1.0.4) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
+4. 🎉 Merged PR [#506](https://github.com/ambicuity/New-Grad-Jobs/pull/506) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
+5. 💪 Opened PR [#506](https://github.com/ambicuity/New-Grad-Jobs/pull/506) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
 <!--END_SECTION:activity-->
 
 </details>
