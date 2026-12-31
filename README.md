@@ -75,11 +75,11 @@
 <summary><sub>Recent public activity</sub></summary>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#316](https://github.com/ambicuity/New-Grad-Jobs/issues/316#issuecomment-8202794960) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
-2. 🎉 Merged PR [#515](https://github.com/ambicuity/New-Grad-Jobs/pull/515) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
-3. 💪 Opened PR [#515](https://github.com/ambicuity/New-Grad-Jobs/pull/515) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
-4. 🚀 Published release [Relay TV 2.0.0 for Mac](https://github.com/ambicuity/relay-tv/releases/tag/v2.0.0) in [ambicuity/relay-tv](https://github.com/ambicuity/relay-tv)
-5. 🎉 Merged PR [#2](https://github.com/ambicuity/Tiler/pull/2) in [ambicuity/Tiler](https://github.com/ambicuity/Tiler)
+1. 🚀 Published release [Relay TV 2.0.2 for Mac](https://github.com/ambicuity/relay-tv/releases/tag/mac-2.0.2) in [ambicuity/relay-tv](https://github.com/ambicuity/relay-tv)
+2. 🚀 Published release [Relay TV 2.0.1 for Mac](https://github.com/ambicuity/relay-tv/releases/tag/mac-2.0.1) in [ambicuity/relay-tv](https://github.com/ambicuity/relay-tv)
+3. 🗣 Commented on [#316](https://github.com/ambicuity/New-Grad-Jobs/issues/316#issuecomment-8202794960) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
+4. 🎉 Merged PR [#515](https://github.com/ambicuity/New-Grad-Jobs/pull/515) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
+5. 💪 Opened PR [#515](https://github.com/ambicuity/New-Grad-Jobs/pull/515) in [ambicuity/New-Grad-Jobs](https://github.com/ambicuity/New-Grad-Jobs)
 <!--END_SECTION:activity-->
 
 </details>
